@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Olaoluwa Oluwarotimi — Software and AI Systems Engineer">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="82%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ecg-grad-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A1628" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="accent-bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#0A1628" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#E2E8F0" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#CBD5E1" stroke-width="0.7" opacity="0.35"/>
+    </pattern>
+    <clipPath id="card-clip-light">
+      <rect x="1" y="1" width="1198" height="298" rx="16"/>
+    </clipPath>
+    <style>
+      @keyframes blink {
+        0%, 48% { opacity: 1; }
+        50%, 96% { opacity: 0.15; }
+        100% { opacity: 1; }
+      }
+      @keyframes pulse-dot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      .cursor-blink { animation: blink 1.4s steps(1, end) infinite; }
+      .status-pulse { animation: pulse-dot 2.4s ease-in-out infinite; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect x="0" y="0" width="1200" height="300" fill="url(#bg-light)"/>
+    <rect x="0" y="0" width="1200" height="300" fill="url(#grid-light)"/>
+    <rect x="0" y="0" width="1200" height="300" fill="url(#glow-light)"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-bar-light)"/>
+
+    <!-- Subtle decorative corner crosshairs -->
+    <g stroke="#94A3B8" stroke-width="1" opacity="0.45">
+      <path d="M 32 24 H 44 M 38 18 V 30"/>
+      <path d="M 1156 276 H 1168 M 1162 270 V 282"/>
+    </g>
+
+    <!-- Top row: Monogram badge (left) and status pill (right) -->
+    <g>
+      <rect x="64" y="34" width="68" height="32" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+      <text x="98" y="55" text-anchor="middle" class="mono" font-size="14" font-weight="700" letter-spacing="0.4" fill="#0A1628">O.O<tspan class="cursor-blink" fill="#0284C7">_</tspan></text>
+    </g>
+
+    <g>
+      <rect x="850" y="34" width="286" height="32" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+      <circle cx="872" cy="50" r="4.2" fill="#0284C7" class="status-pulse"/>
+      <text x="886" y="54" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#334155">OPEN TO OPPORTUNITIES · EUL '27</text>
+    </g>
+
+    <!-- Main typography block (left) -->
+    <text x="64" y="138" class="sans" font-size="48" font-weight="700" letter-spacing="-1.2" fill="#0A1628">Olaoluwa Oluwarotimi</text>
+
+    <text x="64" y="182" class="mono" font-size="20" font-weight="500" letter-spacing="-0.2" fill="#475569"><tspan fill="#0284C7" font-weight="700">&lt;</tspan> Software &amp; AI Systems Engineer <tspan fill="#0284C7" font-weight="700">/&gt;</tspan></text>
+
+    <!-- Domain pills row -->
+    <g>
+      <rect x="64" y="224" width="158" height="32" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="143" y="244" text-anchor="middle" class="mono" font-size="11.5" font-weight="500" fill="#334155">Clinical AI &amp; ML</text>
+
+      <rect x="234" y="224" width="134" height="32" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="301" y="244" text-anchor="middle" class="mono" font-size="11.5" font-weight="500" fill="#334155">Native C++20</text>
+
+      <rect x="380" y="224" width="144" height="32" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="452" y="244" text-anchor="middle" class="mono" font-size="11.5" font-weight="500" fill="#334155">Full-Stack Web</text>
+
+      <rect x="536" y="224" width="124" height="32" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="598" y="244" text-anchor="middle" class="mono" font-size="11.5" font-weight="500" fill="#334155">Unity Games</text>
+    </g>
+
+    <!-- Right-side engineering telemetry panel: ECG waveform -> neural/graph nodes -->
+    <g>
+      <rect x="760" y="92" width="376" height="164" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+      <!-- Panel top bar -->
+      <line x1="760" y1="122" x2="1136" y2="122" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="780" cy="107" r="3.5" fill="#CBD5E1"/>
+      <circle cx="793" cy="107" r="3.5" fill="#CBD5E1"/>
+      <circle cx="806" cy="107" r="3.5" fill="#0284C7"/>
+      <text x="822" y="111" class="mono" font-size="10" letter-spacing="0.9" fill="#475569">ECG SIGNAL → GRAPH</text>
+      <text x="1118" y="111" text-anchor="end" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#0284C7">ACTIVE</text>
+
+      <!-- Subtle oscilloscope grid inside panel -->
+      <g stroke="#E2E8F0" stroke-width="0.9">
+        <line x1="778" y1="146" x2="1118" y2="146"/>
+        <line x1="778" y1="176" x2="1118" y2="176"/>
+        <line x1="778" y1="206" x2="1118" y2="206"/>
+        <line x1="836" y1="132" x2="836" y2="220"/>
+        <line x1="896" y1="132" x2="896" y2="220"/>
+        <line x1="956" y1="132" x2="956" y2="220"/>
+        <line x1="1016" y1="132" x2="1016" y2="220"/>
+      </g>
+
+      <!-- Stylized ECG waveform path -->
+      <path d="M 778 184 L 806 184 C 812 184, 815 174, 822 174 C 829 174, 832 184, 838 184 L 850 184 L 857 195 L 869 138 L 881 212 L 891 184 L 906 184 C 915 184, 920 169, 930 169 C 940 169, 945 184, 954 184 L 976 184 L 983 191 L 991 154 L 999 200 L 1007 184 L 1024 184"
+            fill="none" stroke="url(#ecg-grad-light)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Transition dot & neural/dependency graph edges -->
+      <g stroke="#0A1628" stroke-width="1.1" opacity="0.35">
+        <line x1="1024" y1="184" x2="1056" y2="152"/>
+        <line x1="1024" y1="184" x2="1062" y2="184"/>
+        <line x1="1024" y1="184" x2="1056" y2="212"/>
+        <line x1="1056" y1="152" x2="1104" y2="162"/>
+        <line x1="1056" y1="152" x2="1104" y2="196"/>
+        <line x1="1062" y1="184" x2="1104" y2="162"/>
+        <line x1="1062" y1="184" x2="1104" y2="196"/>
+        <line x1="1056" y1="212" x2="1104" y2="196"/>
+      </g>
+
+      <!-- Graph nodes -->
+      <circle cx="1024" cy="184" r="4.5" fill="#0284C7"/>
+      <circle cx="1056" cy="152" r="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+      <circle cx="1062" cy="184" r="4" fill="#FFFFFF" stroke="#0A1628" stroke-width="1.8"/>
+      <circle cx="1056" cy="212" r="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+      <circle cx="1104" cy="162" r="5" fill="#0284C7"/>
+      <circle cx="1104" cy="196" r="4.5" fill="#0A1628"/>
+
+      <!-- Panel bottom label row -->
+      <line x1="760" y1="226" x2="1136" y2="226" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="778" y="245" class="mono" font-size="9.5" letter-spacing="0.8" fill="#64748B">PYTORCH · C++20 · TYPESCRIPT</text>
+      <text x="1118" y="245" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.6" fill="#475569">@SAIVI-9</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+</svg>
