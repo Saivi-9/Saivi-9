@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 228" width="580" height="228" role="img" aria-label="Oluwarotimi Specialist Clinic">
+  <defs>
+    <linearGradient id="c-bg-card-clinic-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090F1E"/>
+    </linearGradient>
+    <radialGradient id="c-gl-card-clinic-dark" cx="92%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c-clip-card-clinic-dark">
+      <rect x="1" y="1" width="578" height="226" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#c-clip-card-clinic-dark)">
+    <rect x="0" y="0" width="580" height="228" fill="url(#c-bg-card-clinic-dark)"/>
+    <rect x="0" y="0" width="580" height="228" fill="url(#c-gl-card-clinic-dark)"/>
+    <rect x="0" y="0" width="580" height="4" fill="#10B981"/>
+
+    <!-- Icon badge + eyebrow -->
+    <rect x="24" y="20" width="34" height="34" rx="9" fill="#063626" stroke="#047857" stroke-width="1"/>
+    <g transform="translate(31, 27)"><path d="M 10 2.5 L 16.5 5.2 V 10 C 16.5 13.8 13.7 16.8 10 18 C 6.3 16.8 3.5 13.8 3.5 10 V 5.2 Z" fill="none" stroke="#10B981" stroke-width="1.7" stroke-linejoin="round"/><path d="M 10 7 V 13 M 7 10 H 13" stroke="#10B981" stroke-width="1.8" stroke-linecap="round"/></g>
+    <text x="69" y="41" class="mono" font-size="10.2" font-weight="700" letter-spacing="0.55" fill="#6EE7B7">HEALTHCARE WEB · NEXT.JS</text>
+
+    <!-- Metric pill -->
+    <rect x="408" y="25" width="148" height="24" rx="12" fill="#0B1221" stroke="#047857" stroke-width="0.9"/>
+    <text x="482" y="40.5" text-anchor="middle" class="mono" font-size="9.6" font-weight="700" fill="#6EE7B7">Zero-PII · Production</text>
+
+    <!-- Title + arrow -->
+    <text x="24" y="88" class="sans" font-size="21" font-weight="800" letter-spacing="-0.45" fill="#F8FAFC">Oluwarotimi Specialist Clinic</text>
+    <text x="556" y="87" text-anchor="end" class="mono" font-size="16" font-weight="600" fill="#10B981">↗</text>
+
+    <!-- Description -->
+    <text x="24" y="116" class="sans" font-size="13" fill="#94A3B8">Production cardiology clinic &amp; diagnostic centre platform with</text>
+    <text x="24" y="136" class="sans" font-size="13" fill="#94A3B8">stateless zero-PII design, fail-closed Origin/rate-limit/UUIDv4</text>
+    <text x="24" y="156" class="sans" font-size="13" fill="#94A3B8">appointment delivery, WhatsApp booking, and restored SVG crest.</text>
+
+    <!-- Subtle separator -->
+    <line x1="24" y1="170" x2="556" y2="170" stroke="#1E293B" stroke-width="0.8" opacity="0.65"/>
+
+    <!-- Tech chips -->
+    <rect x="24" y="180" width="82" height="24" rx="6" fill="#111827" stroke="#263449" stroke-width="1"/>
+      <text x="65" y="196" text-anchor="middle" class="mono" font-size="10.2" font-weight="500" fill="#CBD5E1">TypeScript</text><rect x="114" y="180" width="63" height="24" rx="6" fill="#111827" stroke="#263449" stroke-width="1"/>
+      <text x="145.5" y="196" text-anchor="middle" class="mono" font-size="10.2" font-weight="500" fill="#CBD5E1">Next.js</text><rect x="185" y="180" width="132" height="24" rx="6" fill="#111827" stroke="#263449" stroke-width="1"/>
+      <text x="251" y="196" text-anchor="middle" class="mono" font-size="10.2" font-weight="500" fill="#CBD5E1">Cloudflare Workers</text><rect x="325" y="180" width="46" height="24" rx="6" fill="#111827" stroke="#263449" stroke-width="1"/>
+      <text x="348" y="196" text-anchor="middle" class="mono" font-size="10.2" font-weight="500" fill="#CBD5E1">SVG</text>
+  </g>
+  <rect x="1" y="1" width="578" height="226" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3"/>
+</svg>

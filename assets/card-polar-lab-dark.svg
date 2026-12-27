@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 228" width="580" height="228" role="img" aria-label="Polar Drawing Lab">
+  <defs>
+    <linearGradient id="c-bg-card-polar-lab-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090F1E"/>
+    </linearGradient>
+    <radialGradient id="c-gl-card-polar-lab-dark" cx="92%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c-clip-card-polar-lab-dark">
+      <rect x="1" y="1" width="578" height="226" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#c-clip-card-polar-lab-dark)">
+    <rect x="0" y="0" width="580" height="228" fill="url(#c-bg-card-polar-lab-dark)"/>
+    <rect x="0" y="0" width="580" height="228" fill="url(#c-gl-card-polar-lab-dark)"/>
+    <rect x="0" y="0" width="580" height="4" fill="#EC4899"/>
+
+    <!-- Icon badge + eyebrow -->
+    <rect x="24" y="20" width="34" height="34" rx="9" fill="#4A0E2E" stroke="#BE185D" stroke-width="1"/>
+    <g transform="translate(31, 27)"><circle cx="10" cy="10" r="7" fill="none" stroke="#EC4899" stroke-width="1.4" opacity="0.45"/><path d="M 10 3 C 13 6, 13 14, 10 17 C 7 14, 7 6, 10 3 Z M 3 10 C 6 7, 14 7, 17 10 C 14 13, 6 13, 3 10 Z" fill="none" stroke="#EC4899" stroke-width="1.6"/></g>
+    <text x="69" y="41" class="mono" font-size="10.2" font-weight="700" letter-spacing="0.55" fill="#F9A8D4">GRAPHICS · C++17 &amp; GORGON 4.2</text>
+
+    <!-- Metric pill -->
+    <rect x="414" y="25" width="142" height="24" rx="12" fill="#0B1221" stroke="#BE185D" stroke-width="0.9"/>
+    <text x="485" y="40.5" text-anchor="middle" class="mono" font-size="9.6" font-weight="700" fill="#F9A8D4">5 Rasterizers · Live</text>
+
+    <!-- Title + arrow -->
+    <text x="24" y="88" class="sans" font-size="21" font-weight="800" letter-spacing="-0.45" fill="#F8FAFC">Polar Drawing Lab</text>
+    <text x="556" y="87" text-anchor="end" class="mono" font-size="16" font-weight="600" fill="#EC4899">↗</text>
+
+    <!-- Description -->
+    <text x="24" y="116" class="sans" font-size="13" fill="#94A3B8">Interactive C++17 polar geometry workbench comparing 5 rasterizers</text>
+    <text x="24" y="136" class="sans" font-size="13" fill="#94A3B8">(Direct Plot, Bresenham, Xiaolin Wu AA, Gorgon CGI Vector &amp; Implicit</text>
+    <text x="24" y="156" class="sans" font-size="13" fill="#94A3B8">Scan) on Rose &amp; Maurer curves plus AET scanline polygon fill.</text>
+
+    <!-- Subtle separator -->
+    <line x1="24" y1="170" x2="556" y2="170" stroke="#1E293B" stroke-width="0.8" opacity="0.65"/>
+
+    <!-- Tech chips -->
+    <rect x="24" y="180" width="50" height="24" rx="6" fill="#111827" stroke="#263449" stroke-width="1"/>
+      <text x="49" y="196" text-anchor="middle" class="mono" font-size="10.2" font-weight="500" fill="#CBD5E1">C++17</text><rect x="82" y="180" width="82" height="24" rx="6" fill="#111827" stroke="#263449" stroke-width="1"/>
+      <text x="123" y="196" text-anchor="middle" class="mono" font-size="10.2" font-weight="500" fill="#CBD5E1">Gorgon 4.2</text><rect x="172" y="180" width="50" height="24" rx="6" fill="#111827" stroke="#263449" stroke-width="1"/>
+      <text x="197" y="196" text-anchor="middle" class="mono" font-size="10.2" font-weight="500" fill="#CBD5E1">CMake</text><rect x="230" y="180" width="101" height="24" rx="6" fill="#111827" stroke="#263449" stroke-width="1"/>
+      <text x="280.5" y="196" text-anchor="middle" class="mono" font-size="10.2" font-weight="500" fill="#CBD5E1">Rasterization</text>
+  </g>
+  <rect x="1" y="1" width="578" height="226" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3"/>
+</svg>

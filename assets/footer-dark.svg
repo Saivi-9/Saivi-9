@@ -1,24 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="O.O_ Olaoluwa Oluwarotimi Built for Impact @Saivi-9">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="O.O_ Olaoluwa Oluwarotimi Engineered for Impact @Saivi-9">
   <defs>
-    <linearGradient id="footer-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="ft-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#1E293B" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#12E6F8" stop-opacity="0.4"/>
-      <stop offset="50%" stop-color="#12E6F8" stop-opacity="0.85"/>
-      <stop offset="78%" stop-color="#12E6F8" stop-opacity="0.4"/>
+      <stop offset="22%" stop-color="#12E6F8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#12E6F8"/>
+      <stop offset="78%" stop-color="#A855F7" stop-opacity="0.5"/>
       <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ft-sweep-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#12E6F8"/>
+      <stop offset="50%" stop-color="#12E6F8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
     </linearGradient>
     <style>
       .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes ft-sweep {
+        0% { stroke-dashoffset: 1120; }
+        100% { stroke-dashoffset: -240; }
+      }
+      .ft-anim { stroke-dasharray: 180 940; animation: ft-sweep 4.2s linear infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="1198" height="82" rx="12" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1" y="1" width="1198" height="94" rx="14" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
 
-  <!-- Delicate ECG/signal horizon line -->
-  <path d="M 100 28 L 548 28 L 558 28 L 564 21 L 571 34 L 578 13 L 586 38 L 593 28 L 605 28 L 614 23 L 623 28 L 1100 28"
-        fill="none" stroke="url(#footer-line-dark)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <!-- Static dim horizon -->
+  <path d="M 60 30 L 538 30 L 549 30 L 556 22 L 564 38 L 573 12 L 582 43 L 591 30 L 606 30 L 617 23 L 628 30 L 1140 30" fill="none" stroke="url(#ft-line-dark)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+  <!-- Animated glowing pulse sweep -->
+  <path d="M 60 30 L 538 30 L 549 30 L 556 22 L 564 38 L 573 12 L 582 43 L 591 30 L 606 30 L 617 23 L 628 30 L 1140 30" fill="none" stroke="url(#ft-sweep-dark)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="ft-anim"/>
 
-  <text x="600" y="60" text-anchor="middle" class="mono" font-size="11.5" font-weight="500" letter-spacing="1.6" fill="#94A3B8">
-    <tspan fill="#F8FAFC" font-weight="700">O.O</tspan><tspan fill="#12E6F8" font-weight="700">_</tspan>  ·  OLAOLUWA OLUWAROTIMI  ·  BUILT FOR IMPACT  ·  <tspan fill="#12E6F8">@SAIVI-9</tspan>
+  <text x="600" y="62" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.5" fill="#CBD5E1">
+    <tspan fill="#F8FAFC" font-weight="800">O.O</tspan><tspan fill="#12E6F8" font-weight="800">_</tspan>  ·  OLAOLUWA OLUWAROTIMI  ·  ENGINEERED FOR IMPACT  ·  <tspan fill="#12E6F8">@SAIVI-9</tspan>
+  </text>
+  <text x="600" y="80" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.1" fill="#64748B">
+    EUROPEAN UNIVERSITY OF LEFKE '27  ·  CLINICAL AI · C++20 · FULL-STACK · UNITY 6
   </text>
 </svg>
