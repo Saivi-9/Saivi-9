@@ -137,9 +137,9 @@ Software Engineering student at the **European University of Lefke** (`2027`) bu
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,cpp,cs,js,pytorch,sklearn,react,nextjs,tailwind,fastapi,flask,django,express,postgres,sqlite,cmake,unity,docker,git,githubactions,cloudflare,vite,pnpm&perline=12&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,cpp,cs,js,pytorch,sklearn,react,nextjs,tailwind,fastapi,flask,django,express,postgres,sqlite,cmake,unity,docker,git,githubactions,cloudflare,vite,pnpm&perline=12&theme=light" />
-    <img alt="Core languages, AI/ML, web, systems, and DevOps stack" src="https://skillicons.dev/icons?i=py,ts,cpp,cs,js,pytorch,sklearn,react,nextjs,tailwind,fastapi,flask,django,express,postgres,sqlite,cmake,unity,docker,git,githubactions,cloudflare,vite,pnpm&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Ccpp%2Ccs%2Cjs%2Cpytorch%2Csklearn%2Creact%2Cnextjs%2Ctailwind%2Cfastapi%2Cflask%2Cdjango%2Cexpress%2Cpostgres%2Csqlite%2Ccmake%2Cunity%2Cdocker%2Cgit%2Cgithubactions%2Ccloudflare%2Cvite%2Cpnpm&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Ccpp%2Ccs%2Cjs%2Cpytorch%2Csklearn%2Creact%2Cnextjs%2Ctailwind%2Cfastapi%2Cflask%2Cdjango%2Cexpress%2Cpostgres%2Csqlite%2Ccmake%2Cunity%2Cdocker%2Cgit%2Cgithubactions%2Ccloudflare%2Cvite%2Cpnpm&perline=12&theme=light" />
+    <img alt="Core languages, AI/ML, web, systems, and DevOps stack" src="https://skillicons.dev/icons?i=py%2Cts%2Ccpp%2Ccs%2Cjs%2Cpytorch%2Csklearn%2Creact%2Cnextjs%2Ctailwind%2Cfastapi%2Cflask%2Cdjango%2Cexpress%2Cpostgres%2Csqlite%2Ccmake%2Cunity%2Cdocker%2Cgit%2Cgithubactions%2Ccloudflare%2Cvite%2Cpnpm&perline=12&theme=dark" />
   </picture>
 </p>
 
